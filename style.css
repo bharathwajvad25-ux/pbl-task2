@@ -1,0 +1,140 @@
+.top {
+    background-color: skyblue;
+    padding: 20px;
+    margin-bottom: 20px;
+}
+
+.top table {
+    padding-left: 1280px;
+}
+
+.top td {
+    padding-right: 20px;
+}
+
+.top td:hover {
+
+    color: white;
+}
+
+.back img {
+    width: 1500px;
+    height: 1000px;
+}
+
+.back h1 {
+    position: absolute;
+    top: 90%;
+    left: 30%;
+    font-size: 40px;
+    animation-name: bs;
+    animation-duration: 5s;
+    animation-iteration-count: 4s;
+}
+
+@keyframes bs {
+    0% {
+        transform: scale(.5, 1);
+    }
+
+}
+
+.photo button {
+    border-radius: 20px;
+}
+
+.photo img {
+    width: 480px;
+    border-radius: 20px;
+}
+
+.photo button:hover {
+    transform: translateY(-10px);
+}
+
+.boxes {
+    display: flex;
+    flex-direction: row;
+}
+
+.box1 {
+    background-color: aqua;
+    width: 240px;
+    height: 240px;
+    padding: 120px;
+    border-color: red;
+    border-radius: 10px;
+    border-style: solid;
+    margin-right: 10px;
+}
+
+.box1 h1 {
+    color: white;
+}
+
+.box1 button {
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.box1 button:hover {
+    background-color: orange;
+}
+
+.box2 {
+    background-color: aqua;
+    width: 240px;
+    height: 240px;
+    padding: 120px;
+    border-color: red;
+    border-radius: 10px;
+    border-style: solid;
+    margin-right: 10px;
+}
+
+.box2 h1 {
+    color: goldenrod
+}
+
+.box2 button {
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.box2 button:hover {
+    background-color: orange;
+}
+
+.box3 {
+    background-color: aqua;
+    width: 240px;
+    height: 240px;
+    padding: 120px;
+    border-color: red;
+    border-radius: 10px;
+    border-style: solid;
+}
+
+.box3 h1 {
+    color: red;
+}
+
+.box3 button {
+    border-radius: 20px;
+    padding: 10px;
+}
+
+.box3 button:hover {
+    background-color: orange;
+}
+
+.last samp:hover {
+    color: blue;
+}
+
+.last {
+    background-color: lightgreen;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
